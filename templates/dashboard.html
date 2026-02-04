@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Hola {{user.username}}</h1>
+<h3>Tus Favoritos:</h3>
+{% for f in favs %}
+<div>
+  <img src="{{f.image}}" width="120">
+  <p>{{f.name}}</p>
+  <p>{{f.info}}</p>
+</div>
+{% endfor %}
+{% endblock %}

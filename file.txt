@@ -1,0 +1,34 @@
+Haz me este app parte por parte y tiene que funcionar aqui estan todos informaciones de un manera corta y como un debutant en programacion
+
+
+1-Proyecto ejecutable y navegacion basica:
+-la app debe arrancar correctamente y debe existir una pagina de inicio accesible desde navigador.
+-una pagina about accesible desde la aplicacion
+-debe existir una pagina error 404 personalizada
+
+2-Registro login y session
+-Registro de usuarios persistenete en base de datos
+-Rediriccion al registrae direct al dashboard con session activa
+-login de usuario con session activa
+-logout que finalice la session
+-La contrasena de puede almacenarse en texto plano
+
+3-Favoritos automaticos desde API externa
+- Al registrar el usuario con rol normal:
+    -la aplicaicon debe consultar un api externa 
+    -debe seleccionar 5 elementos de forma aleatoria
+    -debe almacenar dichos elementos como favoritos del usuario en base de datos
+- Cada favorito debe guardar informacion basica del elemento inculendo:
+    -imagen
+    -info textual relevante
+-Tras iniciar sesion:
+    -el usuario debe ver en su panel unicamente sus proprios favoritos
+    - los favoritos deben mostrarse correctamente en la vista (icl imagen y info basica)
+LA API externa es Futurama API
+
+
+4-Rol admin y acceso condicionado
+-Distingir entre usuarios normales y administradores en web
+- el role de usuario debe validarse al iniciar session
+-solo si el usuario logueado es administardor : 
+    debe aparece un enlace en una zona de autenticacion especial accesible mediante ruta :/auth
